@@ -184,5 +184,4 @@ python train.py --lr 5e-4
 ## 📚 参考文献
 
 - Aziz K, Settari A. Petroleum reservoir simulation[M]. London: Applied Science Publishers, 1979.
-- Peaceman D W. Interpretation of well-block pressures in numerical reservoir simulation[J]. SPE Journal, 1978, 18(3): 183-194.
-- 论文: 白盒完全可解释神经网络算法 (GPUN-PUR), Nature Water, 2025
+- Peaceman D W. Interpretation of well-block pressures in numerical reservoir simulation[J]. SPE Journal, 1978, 18(3): 183-194
