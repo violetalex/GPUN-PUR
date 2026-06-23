@@ -1,0 +1,56 @@
+{
+    "_说明": "郝现河4区块 GPUN 模型配置",
+    
+    "grid": {
+        "nx": 24,
+        "ny": 24,
+        "nz": 5,
+        "dx": 55.0,
+        "dy": 55.0,
+        "dz": 5.0,
+        "_x_range_m": [4145786, 4147259],
+        "_y_range_m": [20619867, 20622945],
+        "_field_size_m": {"x": 1320, "y": 1320}
+    },
+
+    "wells": {
+        "production_count": 24,
+        "injection_count": 15
+    },
+    
+    "training": {
+        "n_layers": 120,
+        "dt_per_layer_days": 3.0,
+        "total_sim_days": 360,
+        "max_epochs": 500,
+        "learning_rate": 1e-5,
+        "weight_decay": 1e-6,
+        "gradient_clip": 2.0,
+        "early_stopping_patience": 50,
+        "loss_weights": {
+            "pressure": 1.0,
+            "physics": 0.1,
+            "geology": 0.002
+        },
+        "K_learning_rate_multiplier": 30.0,
+        "phi_learning_rate_multiplier": 1.0
+    },
+    
+    "physics": {
+        "use_gravity": true,
+        "cfl_threshold": 0.5,
+        "K_min_mD": 1.0,
+        "K_max_mD": 10000.0,
+        "phi_min": 0.05,
+        "phi_max": 0.40,
+        "initial_pressure_MPa": 25.0,
+        "initial_S_o": 0.75,
+        "initial_S_w": 0.25
+    },
+    
+    "output": {
+        "save_dir": "outputs",
+        "plot_every": 10,
+        "save_checkpoint_every": 50
+    }
+}

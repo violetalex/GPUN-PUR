@@ -1,0 +1,16 @@
+{
+  "nx": 24,
+  "ny": 24,
+  "nz": 5,
+  "dx": 55.0,
+  "dy": 55.0,
+  "dz": 5.0,
+  "n_channels": 3,
+  "channel_width_range": "162-198 m",
+  "n_interbeds": 23,
+  "K_channel_core": "280.0-350.0 mD",
+  "K_channel_edge": "120.0-180.0 mD",
+  "n_producers": 24,
+  "n_injectors": 15,
+  "n_time_steps": 120
+}

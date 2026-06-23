@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Training outputs (generated, keep dir structure)
+outputs/*
+!outputs/.gitkeep
+
+# Synthetic data (user generates via generate_synthetic.py)
+data/synthetic_channel/*.npz
+data/synthetic_channel/*.png
+
+# Confidential data (MUST NOT be in repo)
+data/assets/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dist
+dist/
+*.egg-info/
+build/
+
+# Environment
+.venv/
+venv/
+env/
+
+# PyTorch
+*.pth
+*.pt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cache
+.cache/
